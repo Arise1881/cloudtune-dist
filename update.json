@@ -1,8 +1,8 @@
 {
-  "version": "3.0.74",
-  "versionCode": 274,
+  "version": "3.0.75",
+  "versionCode": 275,
   "appName": "CloudTune",
-  "notes": "3.0.74+274 — Parça açılış hızı 3.0.65 akışına yaklaştırıldı: player resolve öncelikli (semafor bypass), visitorData 600ms timeout, googlevideo URI hızlı reuse. İndirme bildirimleri throttle edildi, kapak görselleri memCache/fade optimize edildi, indirme init dosya kontrolleri async. Android/Linux/Web yeniden derlendi. Windows/IPA bu Linux ortamında yeniden derlenemedi, mevcut paketler korundu.",
+  "notes": "3.0.75+275 — 3.0.72 tabanındaki düzeltmeler + yeni indirme özellikleri + 3.0.74 performans iyileştirmeleri birleştirildi. 10 dk müzik çalmayınca inactivity auto-stop geri eklendi. Parça açılışı hızlı (priority resolve, visitorData 600ms timeout, googlevideo hızlı reuse). İndirme: notify throttle, async init, grup/tek parça silme ve iptal akışları kararlı. Android/Linux/Web güncellendi; Windows/IPA bu Linux ortamında yeniden derlenemedi.",
   "platforms": {
     "android-arm64": "https://github.com/Arise1881/cloudtune-dist/releases/download/cloudtune-latest/CloudTune-arm64.apk",
     "android-armv7": "https://github.com/Arise1881/cloudtune-dist/releases/download/cloudtune-latest/CloudTune-armv7.apk",

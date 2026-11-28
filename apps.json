@@ -10,9 +10,9 @@
     {
       "name": "CloudTune",
       "bundleIdentifier": "com.cloudtune.app",
-      "version": "3.0.74",
+      "version": "3.0.75",
       "versionDate": "2026-11-29T00:00:00Z",
-      "versionDescription": "CloudTune 3.0.74+274 — Parça açılış hızı iyileştirildi, görsel/indirme performans optimizasyonları. Android/Linux/Web güncellendi. Bu Linux ortamında yeni IPA derlenemedi; mevcut IPA korundu.",
+      "versionDescription": "CloudTune 3.0.75+275 — 3.0.72 düzeltmeleri + indirme özellikleri + hızlı açılış/perf + 10 dk inactivity auto-stop. Windows/IPA mevcut paket korundu.",
       "downloadURL": "https://github.com/Arise1881/cloudtune-dist/releases/download/cloudtune-latest/CloudTune.ipa",
       "size": 9724594,
       "iconURL": "https://raw.githubusercontent.com/Arise1881/cloudtune-dist/main/icon.png",

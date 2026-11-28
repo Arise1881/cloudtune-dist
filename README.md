@@ -10,10 +10,12 @@
 </p>
 
 **CloudTune**, şarkıları doğrudan cihazdan YouTube üzerinden arayıp çalan,
-reklamsız ve açık kaynak bir müzik uygulamasıdır. Güncel sürüm `3.0.74+274` (OTA). Android + Linux + Web güncellendi; Windows/IPA bu Linux ortamında yeniden derlenemedi, mevcut paketler korundu. Linux oynatma
+reklamsız ve açık kaynak bir müzik uygulamasıdır. Güncel sürüm `3.0.75+275` (OTA). 3.0.72 düzeltmeleri, indirme özellikleri ve performans iyileştirmeleri dahil. Android + Linux + Web güncellendi; Windows/IPA bu Linux ortamında yeniden derlenemedi. Linux oynatma
 motoru `media_kit + libmpv`'dir; `deb` paketi `libmpv2`'yi otomatik kurar. Windows
 11 paketi eski; iOS kaynak/CI hazır, mevcut IPA eski sürümde.
 Otomatik güncelleme Android/Linux içindir. Hesap, abonelik veya PC sunucusu gerekmez.
+
+**3.0.75+275 (Android + Linux + Web OTA):** 3.0.72 taban düzeltmeleri + indirme özellikleri + 3.0.74 hızlı açılış/performans birleştirildi. 10 dk müzik çalmayınca inactivity auto-stop geri eklendi. İndirme grubu/tek parça silme, iptal, dedupe/retry ve notify throttle kararlı. Windows/IPA mevcut paketler korundu.
 
 **3.0.74+274 (Android + Linux + Web OTA):** Parça açılış hızı 3.0.65 akışına yaklaştırıldı: player resolve öncelikli (semafor bypass), visitorData 600ms timeout, googlevideo URI hızlı reuse. İndirme bildirimleri throttle edildi, kapak görselleri memCache/fade optimize edildi, indirme init dosya kontrolleri async. Windows/IPA mevcut paketler korundu.
 
@@ -121,6 +123,14 @@ anahtarıyla uygulama içi açma kapatılabilir.
 | iOS | `apps.json` kaynağı | ⚠️ Mevcut IPA korundu; bu Linux ortamında yeni iOS build üretilemedi. |
 
 Tüm dosyalar: [son sürüm](https://github.com/Arise1881/cloudtune-dist/releases/tag/cloudtune-latest)
+
+### 3.0.75+275 — Android + Linux + Web OTA
+
+- 3.0.72 düzeltmeleri + yeni indirme özellikleri + 3.0.74 performans iyileştirmeleri birleştirildi.
+- Inactivity: 10 dk müzik çalmayınca auto-stop geri eklendi.
+- İndirme: grup/tek parça silme, iptal, dedupe/retry, notify throttle, async init.
+- Oynatma: priority resolve, visitorData 600ms timeout, googlevideo hızlı reuse.
+- Windows/IPA bu Linux ortamında yeniden derlenemedi; mevcut paketler korundu.
 
 ### 3.0.74+274 — Android + Linux + Web OTA
 
