@@ -12,7 +12,7 @@
       "bundleIdentifier": "com.cloudtune.app",
       "version": "3.0.73",
       "versionDate": "2026-11-28T00:00:00Z",
-      "versionDescription": "CloudTune 3.0.73+273 — Android/Linux/Web güncellendi. Bu Linux ortamında yeni IPA derlenemedi; mevcut IPA paketi korunmuştur.",
+      "versionDescription": "CloudTune 3.0.73+273 — Yeniden yayın: Android/Linux/Web güncellendi, APK assetleri tutarlı yeniden yüklendi. Bu Linux ortamında yeni IPA derlenemedi; mevcut IPA korundu.",
       "downloadURL": "https://github.com/Arise1881/cloudtune-dist/releases/download/cloudtune-latest/CloudTune.ipa",
       "size": 9724594,
       "iconURL": "https://raw.githubusercontent.com/Arise1881/cloudtune-dist/main/icon.png",

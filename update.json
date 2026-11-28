@@ -2,7 +2,7 @@
   "version": "3.0.73",
   "versionCode": 273,
   "appName": "CloudTune",
-  "notes": "3.0.73+273 — Android: YouTube çözümleme/indirme güvenilirliği artırıldı (visitorData + güncel client + çözüm semaforu), toplu indirme dedupe/iptal/dayanıklılık düzeltildi, grup silme/tek parça silme onarıldı. Uygulama içi görsel hata mesajları gizlendi; ayrıntılar Ayarlar > Onarım kayıtlarında. Arama/playlist başlıklarında overflow düzeltildi. Linux: aynı güncellemeler + otomatik güncelleme sonrası yeniden başlatma akışı korunur. Web yenilendi; Windows/IPA bu Linux ortamında yeniden derlenemedi, mevcut paketler korundu.",
+  "notes": "3.0.73+273 (yeniden yayın) — Android/TV: güncelleme paketleri temiz yeniden derlendi ve release assetleri tutarlı şekilde yeniden yüklendi (imza/ABI uyumu). YouTube çözümleme/indirme güvenilirliği, toplu indirme iptal/dedupe, grup silme, ekolayzer recovery, overflow ve görsel hata gizleme düzeltmeleri dahil. Linux: otomatik güncelleme kurulup yeniden başlatılır, güncelle yazısı temizlenir. Web güncel. Windows/IPA bu Linux ortamında yeniden derlenemedi, mevcut paketler korundu.",
   "platforms": {
     "android-arm64": "https://github.com/Arise1881/cloudtune-dist/releases/download/cloudtune-latest/CloudTune-arm64.apk",
     "android-armv7": "https://github.com/Arise1881/cloudtune-dist/releases/download/cloudtune-latest/CloudTune-armv7.apk",

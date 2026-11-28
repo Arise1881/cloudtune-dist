@@ -120,7 +120,7 @@ anahtarıyla uygulama içi açma kapatılabilir.
 
 Tüm dosyalar: [son sürüm](https://github.com/Arise1881/cloudtune-dist/releases/tag/cloudtune-latest)
 
-### 3.0.73+273 — Android + Linux + Web OTA
+### 3.0.73+273 — Android + Linux + Web OTA (yeniden yayın)
 
 - Android/YouTube: `visitorData` + VISIONOS/ANDROID_VR/ANDROID/WEB/MWEB client akışı, playability durumu yenileme, global çözüm semaforu; paralel istek patlaması azaltıldı.
 - İndirme: toplu indirmede aynı id dedupe, 3 worker + başarısızlara tek retry, kullanıcı iptali retry dışı, URI çözüm yolu sadeleştirildi.
