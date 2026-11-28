@@ -10,10 +10,12 @@
 </p>
 
 **CloudTune**, şarkıları doğrudan cihazdan YouTube üzerinden arayıp çalan,
-reklamsız ve açık kaynak bir müzik uygulamasıdır. Güncel sürüm `3.0.73+273` (OTA). Android + Linux + Web güncellendi; Windows/IPA bu Linux ortamında yeniden derlenemedi, mevcut paketler korundu. Linux oynatma
+reklamsız ve açık kaynak bir müzik uygulamasıdır. Güncel sürüm `3.0.74+274` (OTA). Android + Linux + Web güncellendi; Windows/IPA bu Linux ortamında yeniden derlenemedi, mevcut paketler korundu. Linux oynatma
 motoru `media_kit + libmpv`'dir; `deb` paketi `libmpv2`'yi otomatik kurar. Windows
 11 paketi eski; iOS kaynak/CI hazır, mevcut IPA eski sürümde.
 Otomatik güncelleme Android/Linux içindir. Hesap, abonelik veya PC sunucusu gerekmez.
+
+**3.0.74+274 (Android + Linux + Web OTA):** Parça açılış hızı 3.0.65 akışına yaklaştırıldı: player resolve öncelikli (semafor bypass), visitorData 600ms timeout, googlevideo URI hızlı reuse. İndirme bildirimleri throttle edildi, kapak görselleri memCache/fade optimize edildi, indirme init dosya kontrolleri async. Windows/IPA mevcut paketler korundu.
 
 **3.0.73+273 (Android + Linux + Web OTA):** YouTube çözümleme/indirme güvenilirliği artırıldı (visitorData, güncel client’lar, çözüm semaforu). Toplu indirme dedupe/iptal/dayanıklılık ve indirme grubu silme/tek parça silme düzeltildi. Uygulama içi görsel hata mesajları gizlendi; ayrıntılar Ayarlar > Onarım kayıtlarında. Arama/playlist başlıklarında overflow düzeltildi. Linux otomatik güncelleme sonrası yeniden başlatma korunur. Windows/IPA mevcut paketler korundu.
 
@@ -119,6 +121,13 @@ anahtarıyla uygulama içi açma kapatılabilir.
 | iOS | `apps.json` kaynağı | ⚠️ Mevcut IPA korundu; bu Linux ortamında yeni iOS build üretilemedi. |
 
 Tüm dosyalar: [son sürüm](https://github.com/Arise1881/cloudtune-dist/releases/tag/cloudtune-latest)
+
+### 3.0.74+274 — Android + Linux + Web OTA
+
+- Oynatma: parça açılışı 3.0.65 hızlı yoluna çekildi (öncelikli resolve, semafor bypass, visitorData 600ms timeout, googlevideo hızlı reuse).
+- Performans: DownloadService notify throttle, kapaklarda memCache/fade optimizasyonu, indirme init async dosya kontrolleri.
+- Linux: otomatik güncelleme sonrası yeniden başlatma/güncelle yazısı temizlenmesi korunur.
+- Web yenilendi. Windows/IPA bu Linux ortamında yeniden derlenemedi; mevcut paketler korundu.
 
 ### 3.0.73+273 — Android + Linux + Web OTA (yeniden yayın)
 

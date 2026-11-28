@@ -1,8 +1,8 @@
 {
-  "version": "3.0.73",
-  "versionCode": 273,
+  "version": "3.0.74",
+  "versionCode": 274,
   "appName": "CloudTune",
-  "notes": "3.0.73+273 (yeniden yayın) — Android/TV: güncelleme paketleri temiz yeniden derlendi ve release assetleri tutarlı şekilde yeniden yüklendi (imza/ABI uyumu). YouTube çözümleme/indirme güvenilirliği, toplu indirme iptal/dedupe, grup silme, ekolayzer recovery, overflow ve görsel hata gizleme düzeltmeleri dahil. Linux: otomatik güncelleme kurulup yeniden başlatılır, güncelle yazısı temizlenir. Web güncel. Windows/IPA bu Linux ortamında yeniden derlenemedi, mevcut paketler korundu.",
+  "notes": "3.0.74+274 — Parça açılış hızı 3.0.65 akışına yaklaştırıldı: player resolve öncelikli (semafor bypass), visitorData 600ms timeout, googlevideo URI hızlı reuse. İndirme bildirimleri throttle edildi, kapak görselleri memCache/fade optimize edildi, indirme init dosya kontrolleri async. Android/Linux/Web yeniden derlendi. Windows/IPA bu Linux ortamında yeniden derlenemedi, mevcut paketler korundu.",
   "platforms": {
     "android-arm64": "https://github.com/Arise1881/cloudtune-dist/releases/download/cloudtune-latest/CloudTune-arm64.apk",
     "android-armv7": "https://github.com/Arise1881/cloudtune-dist/releases/download/cloudtune-latest/CloudTune-armv7.apk",
