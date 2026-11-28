@@ -10,10 +10,12 @@
 </p>
 
 **CloudTune**, şarkıları doğrudan cihazdan YouTube üzerinden arayıp çalan,
-reklamsız ve açık kaynak bir müzik uygulamasıdır. Güncel sürüm `3.0.72+272` (OTA). Linux + Android mobil + Android TV güncellendi; Windows/IPA/web korunur. Linux oynatma
+reklamsız ve açık kaynak bir müzik uygulamasıdır. Güncel sürüm `3.0.73+273` (OTA). Android + Linux + Web güncellendi; Windows/IPA bu Linux ortamında yeniden derlenemedi, mevcut paketler korundu. Linux oynatma
 motoru `media_kit + libmpv`'dir; `deb` paketi `libmpv2`'yi otomatik kurar. Windows
 11 paketi eski; iOS kaynak/CI hazır, mevcut IPA eski sürümde.
 Otomatik güncelleme Android/Linux içindir. Hesap, abonelik veya PC sunucusu gerekmez.
+
+**3.0.73+273 (Android + Linux + Web OTA):** YouTube çözümleme/indirme güvenilirliği artırıldı (visitorData, güncel client’lar, çözüm semaforu). Toplu indirme dedupe/iptal/dayanıklılık ve indirme grubu silme/tek parça silme düzeltildi. Uygulama içi görsel hata mesajları gizlendi; ayrıntılar Ayarlar > Onarım kayıtlarında. Arama/playlist başlıklarında overflow düzeltildi. Linux otomatik güncelleme sonrası yeniden başlatma korunur. Windows/IPA mevcut paketler korundu.
 
 **3.0.72+272 (Linux + Android + TV OTA):** Linux güncelleme kurulumundan sonra uygulama kendini yeniden başlatır ve tekrar güncelle promptu göstermez. Oynatma listesi/kapak görsellerinde göreli/protokol-göreli URL’ler normalize edildi. Windows/IPA/web korunur.
 
@@ -113,10 +115,20 @@ anahtarıyla uygulama içi açma kapatılabilir.
 | Android x86_64 | `CloudTune-x86_64.apk` | x86 tablet / emülatör |
 | Linux (deb) | `CloudTune-linux.deb` | `sudo apt install ./CloudTune-linux.deb` — Başlat Menüsü ikonu/kısayolu gelir, `cloudtune` komutu çalışır |
 | Linux (tar.gz) | `CloudTune-linux.tar.gz` | `libmpv2` kurulu olmalı: `sudo apt install libmpv2` |
-| Windows 11 | `CloudTune-setup.exe` / `CloudTune-windows.zip` | ⚠️ Eski paket; güncel Windows installer bu Linux ortamında üretilemedi (CI/billing gerekir). 3.0.60+ uygulama kodunda Güncelle, GitHub sürüm sayfasını açar. |
-| iOS | `apps.json` kaynağı | ⚠️ 3.0.52+253 IPA yüklendi (kullanıcı tarafından verildi; bu Linux ortamında yeni iOS build üretilemedi) |
+| Windows 11 | `CloudTune-setup.exe` / `CloudTune-windows.zip` | ⚠️ Mevcut paket korundu; bu Linux ortamında yeni Windows build üretilemedi. |
+| iOS | `apps.json` kaynağı | ⚠️ Mevcut IPA korundu; bu Linux ortamında yeni iOS build üretilemedi. |
 
 Tüm dosyalar: [son sürüm](https://github.com/Arise1881/cloudtune-dist/releases/tag/cloudtune-latest)
+
+### 3.0.73+273 — Android + Linux + Web OTA
+
+- Android/YouTube: `visitorData` + VISIONOS/ANDROID_VR/ANDROID/WEB/MWEB client akışı, playability durumu yenileme, global çözüm semaforu; paralel istek patlaması azaltıldı.
+- İndirme: toplu indirmede aynı id dedupe, 3 worker + başarısızlara tek retry, kullanıcı iptali retry dışı, URI çözüm yolu sadeleştirildi.
+- İndirme grubu: grup silme bool dönüş + id/name fallback; UI yalnızca gerçek silmede “silindi” gösterir. Grup içi tek parça silme korunur.
+- Ekolayzer: `Cannot initialize effect engine` durumunda effect devre dışı bırakılır, ayar kapatılır, akış yeniden açılır.
+- UI: oynatıcı/mini oynatıcı/indirilenler görsel hata mesajları gizlendi; hata nedenleri Ayarlar > Onarım kayıtlarına yazılır. Arama/playlist/indirilenler başlıklarında overflow düzeltildi.
+- Linux: otomatik güncelleme kurulumundan sonra yeniden başlatma ve güncelle bildiriminin temizlenmesi akışı korunur.
+- Web paketi yenilendi. Windows/IPA bu Linux ortamında yeniden derlenemedi; mevcut paketler korundu.
 
 ### 3.0.72+272 — Linux + Android + TV OTA
 
