@@ -10,10 +10,12 @@
 </p>
 
 **CloudTune**, şarkıları doğrudan cihazdan YouTube üzerinden arayıp çalan,
-reklamsız ve açık kaynak bir müzik uygulamasıdır. Güncel sürüm `3.0.75+275` (OTA). 3.0.72 düzeltmeleri, indirme özellikleri ve performans iyileştirmeleri dahil. Android + Linux + Web güncellendi; Windows/IPA bu Linux ortamında yeniden derlenemedi. Linux oynatma
+reklamsız ve açık kaynak bir müzik uygulamasıdır. Güncel sürüm `3.0.76+276` (OTA). Hızlı açılış, görsel bozulma/donma iyileştirmesi, çalmayınca otomatik atlama kapalı, Linux güncelleme ekranı tekrar gösterilmez. Android + Linux + Web güncellendi; Windows/IPA bu Linux ortamında yeniden derlenemedi. Linux oynatma
 motoru `media_kit + libmpv`'dir; `deb` paketi `libmpv2`'yi otomatik kurar. Windows
 11 paketi eski; iOS kaynak/CI hazır, mevcut IPA eski sürümde.
 Otomatik güncelleme Android/Linux içindir. Hesap, abonelik veya PC sunucusu gerekmez.
+
+**3.0.76+276 (Android + Linux + Web OTA):** 3.0.65 hızlı açılış yolu doğrulandı/korundu (priority resolve, visitorData 600ms timeout, googlevideo hızlı reuse). Parça çalmayınca otomatik atlama kapatıldı; parça seçili kalır, ayrıntı Onarım kayıtlarına yazılır. Kapak görsellerinde memCacheHeight kaldırıldı (görüntü bozulması fix) ve fade optimizasyonu eklendi. Linux güncellemede sistem kurulu binary tercih edilir; güncelleme ekranı tekrar gösterilmez. Windows/IPA mevcut paketler korundu.
 
 **3.0.75+275 (Android + Linux + Web OTA):** 3.0.72 taban düzeltmeleri + indirme özellikleri + 3.0.74 hızlı açılış/performans birleştirildi. 10 dk müzik çalmayınca inactivity auto-stop geri eklendi. İndirme grubu/tek parça silme, iptal, dedupe/retry ve notify throttle kararlı. Windows/IPA mevcut paketler korundu.
 
@@ -123,6 +125,14 @@ anahtarıyla uygulama içi açma kapatılabilir.
 | iOS | `apps.json` kaynağı | ⚠️ Mevcut IPA korundu; bu Linux ortamında yeni iOS build üretilemedi. |
 
 Tüm dosyalar: [son sürüm](https://github.com/Arise1881/cloudtune-dist/releases/tag/cloudtune-latest)
+
+### 3.0.76+276 — Android + Linux + Web OTA
+
+- Hızlı açılış: 3.0.65 yolu korundu (priority resolve, visitorData 600ms timeout, googlevideo hızlı reuse).
+- Oynatma: parça çalmayınca otomatik atlama kapatıldı; başarısız parça seçili kalır, ayrıntı Onarım kayıtlarına yazılır.
+- Görseller: memCacheHeight kaldırıldı (bozulma fix), kapaklarda fade optimizasyonu; donma/jank azaltıldı.
+- Linux: güncelleme sonrası sistem kurulu binary ile relaunch; güncelleme ekranı tekrar gösterilmez.
+- Windows/IPA bu Linux ortamında yeniden derlenemedi; mevcut paketler korundu.
 
 ### 3.0.75+275 — Android + Linux + Web OTA
 
