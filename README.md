@@ -10,10 +10,12 @@
 </p>
 
 **CloudTune**, şarkıları doğrudan cihazdan YouTube üzerinden arayıp çalan,
-reklamsız ve açık kaynak bir müzik uygulamasıdır. Güncel sürüm `3.0.77+277` (OTA). Oynatma başlatma fix, kapak yenileme, kaydırma perf, çalmayınca otomatik atlama kapalı, Linux güncelleme ekranı tekrar gösterilmez. Android + Linux + Web güncellendi; Windows paketleri bu sürümde geçici olarak eksik; IPA korundu/güncellendi. Linux oynatma
+reklamsız ve açık kaynak bir müzik uygulamasıdır. Güncel sürüm `3.0.78+278` (OTA). İlk açılış rastgele parça 403/çözüm hatası recovery düzeltildi, kapak/liste perf iyileştirildi, otomatik atlama kapalı. Android + Linux + Web güncellendi; Windows bu sürümde yok; iOS IPA 3.0.77 binary korundu. Linux oynatma
 motoru `media_kit + libmpv`'dir; `deb` paketi `libmpv2`'yi otomatik kurar. Windows
 11 paketi eski; iOS kaynak/CI hazır, mevcut IPA eski sürümde.
 Otomatik güncelleme Android/Linux içindir. Hesap, abonelik veya PC sunucusu gerekmez.
+
+**3.0.78+278 (Android + Linux + Web OTA):** İlk açılışta rastgele parçaya basınca 403/çözüm hatasında oynatmama düzeltildi: hata durumunda URI drop + aynı parça yeniden deneme, idle error safety net, gecikmeli same-track retry eklendi; otomatik atlama yok, parça seçili kalır. YoutubeService warmup eklendi. Kapak/liste perf (RepaintBoundary, low filterQuality, cacheExtent, epoch cache-bust) iyileştirildi. Android/Linux/Web güncellendi; Windows bu sürümde yok (Linux host build yok); iOS IPA 3.0.77 binary korundu (macOS build yok).
 
 **3.0.77+277 (Android + Linux + Web OTA):** Oynatma başlatma güvenilirliği düzeltildi: play() başlamazsa _ensurePlaying başarısız sayılır ve alternatif resolve/retry denenir. Kapaklar sayfa yenilenince cache-bust ile yenilenir; küçük kapaklarda filterQuality.low + memCache optimizasyonu ile simge/kapak kasması azaltıldı. Çalmayınca otomatik atlama kapalı, hızlı açılış yolu korundu. Linux güncelleme sonrası sistem binary relaunch varsayılan. Windows/IPA mevcut paketler korundu.
 

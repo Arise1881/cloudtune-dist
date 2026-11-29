@@ -1,8 +1,8 @@
 {
-  "version": "3.0.77",
-  "versionCode": 277,
+  "version": "3.0.78",
+  "versionCode": 278,
   "appName": "CloudTune",
-  "notes": "3.0.77+277 — Oynatma başlatma güvenilirliği düzeltildi (ensurePlaying başarısızsa alternatif resolve denenir). Kapaklar sayfa yenilenince cache-bust ile yenilenir; küçük kapaklarda filterQuality.low ve memCache optimizasyonu ile kaydırma donmaları azaltıldı. Çalmayınca otomatik atlama kapalı, hızlı açılış yolu korundu. Linux güncelleme sonrası sistem binary relaunch varsayılan; güncelleme ekranı tekrar gösterilmez. Android/Linux/Web/IPA güncellendi; Windows paketleri bu sürümde geçici olarak eksik (Linux hostta yeniden derlenemedi, eski retained binary’ler kayıp).",
+  "notes": "3.0.78+278 — İlk açılışta rastgele parçaya basınca 403/çözüm hatasında oynatmama düzeltildi: oynatma hatasında URI drop + aynı parçayı yeniden deneme, idle hata safety net, gecikmeli same-track retry eklendi; otomatik atlama yok, parça seçili kalır. YoutubeService warmup eklendi. Kapak/liste performansı (RepaintBoundary, low filterQuality, cacheExtent, epoch cache-bust) iyileştirildi. Linux güncelleme/relaunch korunur. Android/Linux/Web güncellendi; Windows bu sürümde yok (Linux hostta build yok), iOS IPA 3.0.77 binary korundu (macOS build yok).",
   "platforms": {
     "android-arm64": "https://github.com/Arise1881/cloudtune-dist/releases/download/cloudtune-latest/CloudTune-arm64.apk",
     "android-armv7": "https://github.com/Arise1881/cloudtune-dist/releases/download/cloudtune-latest/CloudTune-armv7.apk",
