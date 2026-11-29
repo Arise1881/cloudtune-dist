@@ -1,8 +1,8 @@
 {
-  "version": "3.0.79",
-  "versionCode": 279,
+  "version": "3.0.80",
+  "versionCode": 280,
   "appName": "CloudTune",
-  "notes": "3.0.79+279 — İlk açılışta UI oynuyor görünüp ses gelmeme sorunu düzeltildi: audio_session music config eklendi. 3.0.78’in 403 recovery/warmup/perf düzeltmeleri korunur. Android/Linux/Web güncellendi; Windows bu sürümde yok; iOS IPA 3.0.77 binary korundu.",
+  "notes": "3.0.80+280 — İlk parça, sonraki parça ve önceki parça hazır oynatıcı havuzundan 1 sn altında açılır. Wi-Fi/mobil veri için ayrı tampon sınırları korundu. Android/Linux/Web güncellendi; Windows bu sürümde yok, iOS IPA 3.0.77 binary korundu.",
   "platforms": {
     "android-arm64": "https://github.com/Arise1881/cloudtune-dist/releases/download/cloudtune-latest/CloudTune-arm64.apk",
     "android-armv7": "https://github.com/Arise1881/cloudtune-dist/releases/download/cloudtune-latest/CloudTune-armv7.apk",
