@@ -10,7 +10,7 @@
 </p>
 
 **CloudTune**, şarkıları doğrudan cihazdan YouTube üzerinden arayıp çalan,
-reklamsız ve açık kaynak bir müzik uygulamasıdır. Güncel sürüm `3.0.77+277` (OTA). Oynatma başlatma fix, kapak yenileme, kaydırma perf, çalmayınca otomatik atlama kapalı, Linux güncelleme ekranı tekrar gösterilmez. Android + Linux + Web güncellendi; Windows/IPA bu Linux ortamında yeniden derlenemedi. Linux oynatma
+reklamsız ve açık kaynak bir müzik uygulamasıdır. Güncel sürüm `3.0.77+277` (OTA). Oynatma başlatma fix, kapak yenileme, kaydırma perf, çalmayınca otomatik atlama kapalı, Linux güncelleme ekranı tekrar gösterilmez. Android + Linux + Web güncellendi; Windows paketleri bu sürümde geçici olarak eksik; IPA korundu/güncellendi. Linux oynatma
 motoru `media_kit + libmpv`'dir; `deb` paketi `libmpv2`'yi otomatik kurar. Windows
 11 paketi eski; iOS kaynak/CI hazır, mevcut IPA eski sürümde.
 Otomatik güncelleme Android/Linux içindir. Hesap, abonelik veya PC sunucusu gerekmez.
@@ -134,7 +134,7 @@ Tüm dosyalar: [son sürüm](https://github.com/Arise1881/cloudtune-dist/release
 - Görseller: pull-to-refresh kapak cache-bust (`CoverImage.refresh()`), küçük kapaklarda `filterQuality.low`, memCache optimizasyonu.
 - Performans: kapak decode/render maliyeti azaltıldı; kaydırma kasması azaltıldı.
 - Linux: güncelleme sonrası sistem kurulu binary relaunch varsayılan, güncelleme ekranı tekrar gösterilmez.
-- Windows/IPA bu Linux ortamında yeniden derlenemedi; mevcut paketler korundu.
+- Windows paketleri bu sürümde geçici olarak eksik (Linux hostta yeniden derlenemedi, eski retained binary’ler kayıp); IPA güncellendi/korundu.
 
 ### 3.0.76+276 — Android + Linux + Web OTA
 
@@ -142,7 +142,7 @@ Tüm dosyalar: [son sürüm](https://github.com/Arise1881/cloudtune-dist/release
 - Oynatma: parça çalmayınca otomatik atlama kapatıldı; başarısız parça seçili kalır, ayrıntı Onarım kayıtlarına yazılır.
 - Görseller: memCacheHeight kaldırıldı (bozulma fix), kapaklarda fade optimizasyonu; donma/jank azaltıldı.
 - Linux: güncelleme sonrası sistem kurulu binary ile relaunch; güncelleme ekranı tekrar gösterilmez.
-- Windows/IPA bu Linux ortamında yeniden derlenemedi; mevcut paketler korundu.
+- Windows paketleri bu sürümde geçici olarak eksik (Linux hostta yeniden derlenemedi, eski retained binary’ler kayıp); IPA güncellendi/korundu.
 
 ### 3.0.75+275 — Android + Linux + Web OTA
 

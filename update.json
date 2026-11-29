@@ -2,7 +2,7 @@
   "version": "3.0.77",
   "versionCode": 277,
   "appName": "CloudTune",
-  "notes": "3.0.77+277 — Oynatma başlatma güvenilirliği düzeltildi (ensurePlaying başarısızsa alternatif resolve denenir). Kapaklar sayfa yenilenince cache-bust ile yenilenir; küçük kapaklarda filterQuality.low ve memCache optimizasyonu ile kaydırma donmaları azaltıldı. Çalmayınca otomatik atlama kapalı, hızlı açılış yolu korundu. Linux güncelleme sonrası sistem binary relaunch varsayılan; güncelleme ekranı tekrar gösterilmez. Android/Linux/Web güncellendi; Windows/IPA bu Linux ortamında yeniden derlenemedi.",
+  "notes": "3.0.77+277 — Oynatma başlatma güvenilirliği düzeltildi (ensurePlaying başarısızsa alternatif resolve denenir). Kapaklar sayfa yenilenince cache-bust ile yenilenir; küçük kapaklarda filterQuality.low ve memCache optimizasyonu ile kaydırma donmaları azaltıldı. Çalmayınca otomatik atlama kapalı, hızlı açılış yolu korundu. Linux güncelleme sonrası sistem binary relaunch varsayılan; güncelleme ekranı tekrar gösterilmez. Android/Linux/Web/IPA güncellendi; Windows paketleri bu sürümde geçici olarak eksik (Linux hostta yeniden derlenemedi, eski retained binary’ler kayıp).",
   "platforms": {
     "android-arm64": "https://github.com/Arise1881/cloudtune-dist/releases/download/cloudtune-latest/CloudTune-arm64.apk",
     "android-armv7": "https://github.com/Arise1881/cloudtune-dist/releases/download/cloudtune-latest/CloudTune-armv7.apk",
@@ -11,8 +11,6 @@
     "linux": "https://github.com/Arise1881/cloudtune-dist/releases/download/cloudtune-latest/CloudTune-linux.deb",
     "linux-targz": "https://github.com/Arise1881/cloudtune-dist/releases/download/cloudtune-latest/CloudTune-linux.tar.gz",
     "web": "https://github.com/Arise1881/cloudtune-dist/releases/download/cloudtune-latest/CloudTune-web.zip",
-    "ios": "altstore://source?url=https://raw.githubusercontent.com/Arise1881/cloudtune-dist/main/apps.json",
-    "windows": "https://github.com/Arise1881/cloudtune-dist/releases/download/cloudtune-latest/CloudTune-windows.zip",
-    "windows-exe": "https://github.com/Arise1881/cloudtune-dist/releases/download/cloudtune-latest/CloudTune-setup.exe"
+    "ios": "altstore://source?url=https://raw.githubusercontent.com/Arise1881/cloudtune-dist/main/apps.json"
   }
 }
