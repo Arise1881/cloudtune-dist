@@ -10,10 +10,12 @@
 </p>
 
 **CloudTune**, şarkıları doğrudan cihazdan YouTube üzerinden arayıp çalan,
-reklamsız ve açık kaynak bir müzik uygulamasıdır. Güncel sürüm `3.0.78+278` (OTA). İlk açılış rastgele parça 403/çözüm hatası recovery düzeltildi, kapak/liste perf iyileştirildi, otomatik atlama kapalı. Android + Linux + Web güncellendi; Windows bu sürümde yok; iOS IPA 3.0.77 binary korundu. Linux oynatma
+reklamsız ve açık kaynak bir müzik uygulamasıdır. Güncel sürüm `3.0.79+279` (OTA). İlk açılışta ses gelmeme (audio session) düzeltildi; 403 recovery/warmup/perf korunur. Android + Linux + Web güncellendi; Windows bu sürümde yok; iOS IPA 3.0.77 binary korundu. Linux oynatma
 motoru `media_kit + libmpv`'dir; `deb` paketi `libmpv2`'yi otomatik kurar. Windows
 11 paketi eski; iOS kaynak/CI hazır, mevcut IPA eski sürümde.
 Otomatik güncelleme Android/Linux içindir. Hesap, abonelik veya PC sunucusu gerekmez.
+
+**3.0.79+279 (Android + Linux + Web OTA):** İlk açılışta UI oynuyor görünüp ses gelmeme sorunu düzeltildi: `AudioSession.instance` music config (`initAudioSession`) eklendi. 3.0.78’in 403 recovery, idle safety net, delayed same-track retry, YoutubeService warmup ve kapak/liste perf düzeltmeleri korunur. Android/Linux/Web güncellendi; Windows bu sürümde yok; iOS IPA 3.0.77 binary korundu.
 
 **3.0.78+278 (Android + Linux + Web OTA):** İlk açılışta rastgele parçaya basınca 403/çözüm hatasında oynatmama düzeltildi: hata durumunda URI drop + aynı parça yeniden deneme, idle error safety net, gecikmeli same-track retry eklendi; otomatik atlama yok, parça seçili kalır. YoutubeService warmup eklendi. Kapak/liste perf (RepaintBoundary, low filterQuality, cacheExtent, epoch cache-bust) iyileştirildi. Android/Linux/Web güncellendi; Windows bu sürümde yok (Linux host build yok); iOS IPA 3.0.77 binary korundu (macOS build yok).
 
