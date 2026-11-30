@@ -1,8 +1,8 @@
 {
-  "version": "3.0.84",
-  "versionCode": 285,
+  "version": "3.0.85",
+  "versionCode": 286,
   "appName": "CloudTune",
-  "notes": "3.0.84+285 — Android AudioEffect zinciri kaldırıldı (HONOR/Android 15 equalizer hatası sessiz oynatmayı durduruyordu). Eski motor durdurulmadan yeni parçaya geçişte sesler karışıyordu; geçiş artık eski motoru güvenle kapatıyor. İptal edilen yüklemeler oynatma hatası sayılmıyor; kurtarma döngüsü yok. Split ABI build karşılaştırması düzeltildi. 1 sn altı next/prev, Wi-Fi/mobil tampon, 403/expired URI kurtarması korundu. Windows bu sürümde yok, iOS IPA 3.0.77 korundu.",
+  "notes": "3.0.85+286 — Bazı kısıtlı/çözülemeyen YouTube parçalarında kullanıcı hata ekranında kalmıyordu; tüm kurtarma yolları tükenince kuyrukta sonraki çalınabilir parçaya geçiliyor, başarısız parçalar tekrar denenmiyor, elle yeniden seçim taze hak veriyor. WEB_EMBEDDED_PLAYER ve TVHTML5_SIMPLY_EMBEDDED_PLAYER istemcileri eklendi. 3.0.84 Android AudioEffect kaldırma, güvenli eski motor kapatma ve benign hata filtreleri korundu. 1 sn altı next/prev, Wi-Fi/mobil tampon ve 403/expired URI kurtarması korundu. Windows bu sürümde yok, iOS IPA 3.0.77 korundu.",
   "platforms": {
     "android-arm64": "https://github.com/Arise1881/cloudtune-dist/releases/download/cloudtune-latest/CloudTune-arm64.apk",
     "android-armv7": "https://github.com/Arise1881/cloudtune-dist/releases/download/cloudtune-latest/CloudTune-armv7.apk",
