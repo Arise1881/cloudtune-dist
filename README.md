@@ -10,10 +10,16 @@
 </p>
 
 **CloudTune**, şarkıları doğrudan cihazdan YouTube üzerinden arayıp çalan,
-reklamsız ve açık kaynak bir müzik uygulamasıdır. Güncel sürüm `3.0.79+279` (OTA). İlk açılışta ses gelmeme (audio session) düzeltildi; 403 recovery/warmup/perf korunur. Android + Linux + Web güncellendi; Windows bu sürümde yok; iOS IPA 3.0.77 binary korundu. Linux oynatma
+reklamsız ve açık kaynak bir müzik uygulamasıdır. Güncel sürüm `3.0.86+287` (OTA). Gerçek cihazda Wi-Fi ve mobil veriyle kapsamlı geçiş testi yapıldı; eski sesin yeni başlık altında çalması, ses karışması ve takılan parçada kilitlenme giderildi. Android + Linux paketleri güncellendi; `CloudTune-web.zip`, `CloudTune.ipa` ve varsa Windows paketleri korundu. Linux oynatma
 motoru `media_kit + libmpv`'dir; `deb` paketi `libmpv2`'yi otomatik kurar. Windows
 11 paketi eski; iOS kaynak/CI hazır, mevcut IPA eski sürümde.
 Otomatik güncelleme Android/Linux içindir. Hesap, abonelik veya PC sunucusu gerekmez.
+
+**3.0.86+287 (Android + Linux OTA):** Next/prev sırasında eski motor kaynak açılmadan `stopActive()` ile susturuluyor; ikinci stop ile iki ses track’inin üst üste binmesi engellendi. Başlık/görsel değişip eski parçanın çalmaya devam etmesi düzeltildi. İlerlemeyen kaynak 1,5 sn yerel `pause→play` sonrası 4 sn içinde atlanıyor; kısıtlı parçada tüm kurtarma yolları bitince sonraki çalınabilir parçaya geçiliyor. Kuyruk sonundaki next parçayı sıfırlamıyor. HONOR/Android 15’te sessiz çalmaya yol açan Android AudioEffect kaldırıldı. Web/iOS/Windows asset’leri korundu.
+
+**3.0.85+286 (Android + Linux OTA):** Başarısız parçalar otomatik tekrar denenmiyor, elle yeniden seçim taze hak veriyor. `WEB_EMBEDDED_PLAYER` ve `TVHTML5_SIMPLY_EMBEDDED_PLAYER` InnerTube istemcileri eklendi.
+
+**3.0.84+285 (Android + Linux OTA):** Android `AndroidEqualizer`/`AudioPipeline` tamamen kaldırıldı; HONOR/Android 15 `Cannot initialize effect engine ... Error: -3` kaynaklı sessiz oynatma düzeltildi. Eski motor güvenli kapatılıyor, effect-engine ve `Loading interrupted` hataları kurtarma dışında tutuluyor.
 
 **3.0.79+279 (Android + Linux + Web OTA):** İlk açılışta UI oynuyor görünüp ses gelmeme sorunu düzeltildi: `AudioSession.instance` music config (`initAudioSession`) eklendi. 3.0.78’in 403 recovery, idle safety net, delayed same-track retry, YoutubeService warmup ve kapak/liste perf düzeltmeleri korunur. Android/Linux/Web güncellendi; Windows bu sürümde yok; iOS IPA 3.0.77 binary korundu.
 
@@ -131,6 +137,26 @@ anahtarıyla uygulama içi açma kapatılabilir.
 | iOS | `apps.json` kaynağı | ⚠️ Mevcut IPA korundu; bu Linux ortamında yeni iOS build üretilemedi. |
 
 Tüm dosyalar: [son sürüm](https://github.com/Arise1881/cloudtune-dist/releases/tag/cloudtune-latest)
+
+### 3.0.86+287 — Android + Linux OTA
+
+- Eski ses: next/prev/önizleme sırasında eski motor kaynak açılmadan durdurulur; başlık/görsel değişince önceki parça çalmaya devam etmez.
+- Ses karışması: kaynak açılmadan ikinci `stopActive()` ve 500 ms stop timeout; aynı anda iki `AudioTrack` oluşumu engellenir.
+- Takılma: ilerlemeyen kaynakta 1,5 sn yerel `pause→play`, 4 sn içinde sonraki çalınabilir parçaya geçiş; hata ekranında kilitlenme yok.
+- Kuyruk: son parçada next sıfırlama yapmaz; kurtarma tükenince başarısız parça tekrar denenmez, elle seçim taze hak verir.
+- Uyum: HONOR/Android 15 `AudioEffect` engine hatası kaynaklı sessiz çalma kaldırıldı; InnerTube embedded client’ları eklendi.
+- Doğrulama: `flutter analyze` temiz, `flutter test` 120/120; gerçek cihazda Wi-Fi + mobil kapsamlı geçiş testi.
+- Web/iOS/Windows asset’leri korundu.
+
+### 3.0.85+286 — Android + Linux OTA
+
+- `recoverySkipIndex()` tüm kurtarma yolları bitince sonraki çalınabilir parçaya geçer; `_unplayableIds` başarısız parçayı otomatik tekrar denemez.
+- `WEB_EMBEDDED_PLAYER`, `TVHTML5_SIMPLY_EMBEDDED_PLAYER` istemcileri eklendi.
+
+### 3.0.84+285 — Android + Linux OTA
+
+- Android `AndroidEqualizer`/`AudioPipeline` kaldırıldı; effect-engine `-3` hatası kaynaklı sessiz oynatma düzeltildi.
+- Eski motor güvenli kapatılıyor; effect-engine ve `Loading interrupted` hataları kurtarma dışında tutuluyor.
 
 ### 3.0.77+277 — Android + Linux + Web OTA
 
