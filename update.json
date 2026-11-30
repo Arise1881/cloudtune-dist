@@ -1,6 +1,6 @@
 {
-  "version": "3.0.89",
-  "versionCode": 290,
+  "version": "3.0.90",
+  "versionCode": 291,
   "appName": "CloudTune",
   "notes": "3.0.88+289 — 3.0.86 çalışan sürümüne dayalı; bildirim/kilit ekranı ve sihirli kapsüldeki önceki tuşu konumdan bağımsız olarak gerçek önceki parçaya geçiyor; şarkıyı başa sarma davranışı kaldırıldı. Kuyruk sonunda ileri tuşu radyo/tekrar açıkken etkin kalıyor. Geçiş önizlemesi senkron: başlık, kapak ve buffering durumu anında yayınlanıyor; eski motor susturma komutu artık arayüzü bloklamıyor. Her geçişte 200 maddelik kuyruk yeniden serileştirilmiyor; yalnızca kuyruk gerçekten değiştiğinde gönderiliyor. Peş peşe skip basamakları tek atomik grupta toplanıyor, tek net hedef açılıyor (50 ms debounce); çift stop ve sessiz/kilitli geçişler giderildi. Web/iOS/Windows asset'leri korundu.",
   "platforms": {
