@@ -1,8 +1,8 @@
 {
-  "version": "3.0.82",
-  "versionCode": 283,
+  "version": "3.0.83",
+  "versionCode": 284,
   "appName": "CloudTune",
-  "notes": "3.0.82+283 — 3.0.65 stall watchdog geri geldi. Hazır havuzla next/prev 15-21 ms, mobil 604-608 ms ye kadar. Bayat googlevideo URI/403 sonrası önbellek ve hazır tampon düşürülüp taze çözüm zorlanır; kurtarma sırasında medya oturumu PLAYING değil buffering gösterir. Mobil veride Piped arama yedeği. Wi-Fi ve mobil 10 parçalık test: hepsi SES_OK, sessiz PLAYING yok. Android/Linux güncellendi; Windows bu sürümde yok, iOS IPA 3.0.77 korundu.",
+  "notes": "3.0.83+284 — OTA zinciri için sürüm yükseltmesi; davranış değişikliği yok. 3.0.65 stall watchdog, hazır havuzla 1 sn altı next/prev, 403/expired URI taze çözüm kurtarması ve mobil Piped arama yedeği korundu. Android/Linux güncellendi; Windows bu sürümde yok, iOS IPA 3.0.77 korundu.",
   "platforms": {
     "android-arm64": "https://github.com/Arise1881/cloudtune-dist/releases/download/cloudtune-latest/CloudTune-arm64.apk",
     "android-armv7": "https://github.com/Arise1881/cloudtune-dist/releases/download/cloudtune-latest/CloudTune-armv7.apk",
