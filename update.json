@@ -1,8 +1,8 @@
 {
   "version": "3.0.82",
-  "versionCode": 282,
+  "versionCode": 283,
   "appName": "CloudTune",
-  "notes": "3.0.82+282 — Havuz dışı parçada arayüz PLAYING gösterip ses gelmemesi düzeltildi; gerçek native play komutu zorla gönderiliyor. Hazır oynatıcı geçişindeki setVolume gecikmesi kaldırıldı. Android/Linux güncellendi; Windows/iOS varlıkları korundu.",
+  "notes": "3.0.82+283 — 3.0.65 stall watchdog geri geldi. Hazır havuzla next/prev 15-21 ms, mobil 604-608 ms ye kadar. Bayat googlevideo URI/403 sonrası önbellek ve hazır tampon düşürülüp taze çözüm zorlanır; kurtarma sırasında medya oturumu PLAYING değil buffering gösterir. Mobil veride Piped arama yedeği. Wi-Fi ve mobil 10 parçalık test: hepsi SES_OK, sessiz PLAYING yok. Android/Linux güncellendi; Windows bu sürümde yok, iOS IPA 3.0.77 korundu.",
   "platforms": {
     "android-arm64": "https://github.com/Arise1881/cloudtune-dist/releases/download/cloudtune-latest/CloudTune-arm64.apk",
     "android-armv7": "https://github.com/Arise1881/cloudtune-dist/releases/download/cloudtune-latest/CloudTune-armv7.apk",
