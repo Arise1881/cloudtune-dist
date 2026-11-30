@@ -10,10 +10,12 @@
 </p>
 
 **CloudTune**, şarkıları doğrudan cihazdan YouTube üzerinden arayıp çalan,
-reklamsız ve açık kaynak bir müzik uygulamasıdır. Güncel sürüm `3.0.86+287` (OTA). Gerçek cihazda Wi-Fi ve mobil veriyle kapsamlı geçiş testi yapıldı; eski sesin yeni başlık altında çalması, ses karışması ve takılan parçada kilitlenme giderildi. Android + Linux paketleri güncellendi; `CloudTune-web.zip`, `CloudTune.ipa` ve varsa Windows paketleri korundu. Linux oynatma
+reklamsız ve açık kaynak bir müzik uygulamasıdır. Güncel sürüm `3.0.87+288` (OTA). Gerçek cihazda Wi-Fi ve mobil veriyle kapsamlı geçiş testi yapıldı; eski sesin yeni başlık altında çalması, ses karışması ve takılan parçada kilitlenme giderildi. Android + Linux paketleri güncellendi; `CloudTune-web.zip`, `CloudTune.ipa` ve varsa Windows paketleri korundu. Linux oynatma
 motoru `media_kit + libmpv`'dir; `deb` paketi `libmpv2`'yi otomatik kurar. Windows
 11 paketi eski; iOS kaynak/CI hazır, mevcut IPA eski sürümde.
 Otomatik güncelleme Android/Linux içindir. Hesap, abonelik veya PC sunucusu gerekmez.
+
+**3.0.87+288 (Android + Linux OTA):** Bildirim/kilit ekranı ve sihirli kapsüldeki önceki tuşu gerçek önceki parçaya geçiyor; başa sarma kaldırıldı. Kuyruk sonunda ileri tuşu radyo/tekrar açıkken etkin. Geçişte başlık/kapak/buffering anında yayınlanıyor, kuyruk her geçişte yeniden serileştirilmiyor. Peş peşe skip tek hedefde birleşiyor; çift stop, sessizlik ve kilitlenme giderildi. Web/iOS/Windows asset’leri korundu.
 
 **3.0.86+287 (Android + Linux OTA):** Next/prev sırasında eski motor kaynak açılmadan `stopActive()` ile susturuluyor; ikinci stop ile iki ses track’inin üst üste binmesi engellendi. Başlık/görsel değişip eski parçanın çalmaya devam etmesi düzeltildi. İlerlemeyen kaynak 1,5 sn yerel `pause→play` sonrası 4 sn içinde atlanıyor; kısıtlı parçada tüm kurtarma yolları bitince sonraki çalınabilir parçaya geçiliyor. Kuyruk sonundaki next parçayı sıfırlamıyor. HONOR/Android 15’te sessiz çalmaya yol açan Android AudioEffect kaldırıldı. Web/iOS/Windows asset’leri korundu.
 
@@ -137,6 +139,14 @@ anahtarıyla uygulama içi açma kapatılabilir.
 | iOS | `apps.json` kaynağı | ⚠️ Mevcut IPA korundu; bu Linux ortamında yeni iOS build üretilemedi. |
 
 Tüm dosyalar: [son sürüm](https://github.com/Arise1881/cloudtune-dist/releases/tag/cloudtune-latest)
+
+### 3.0.87+288 — Android + Linux OTA
+
+- Önceki tuşu bildirimde, kilit ekranında ve sihirli kapsülde konum fark etmeksizin gerçek önceki parçaya geçiyor.
+- Kuyruk sonunda ileri; radyo açıkken ileri, tekrar tüm liste açıkken her iki yön etkin.
+- Geçiş önizlemesi senkron: başlık, kapak ve buffering durumu dokunuş anında yayınlanıyor; eski motor susturması arayüzü bloklamıyor.
+- Kuyruk listesi yalnızca gerçekten değiştiğinde gönderiliyor; bildirim ve kapsül başlıkları gecikmiyor.
+- Peş peşe skip’ler atomik tek grupta toplanıyor; tek net hedef açılıyor.
 
 ### 3.0.86+287 — Android + Linux OTA
 
