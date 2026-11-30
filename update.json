@@ -1,8 +1,8 @@
 {
-  "version": "3.0.80",
-  "versionCode": 280,
+  "version": "3.0.81",
+  "versionCode": 281,
   "appName": "CloudTune",
-  "notes": "3.0.80+280 — İlk parça, sonraki parça ve önceki parça hazır oynatıcı havuzundan 1 sn altında açılır. Wi-Fi/mobil veri için ayrı tampon sınırları korundu. Android/Linux/Web güncellendi; Windows bu sürümde yok, iOS IPA 3.0.77 binary korundu.",
+  "notes": "3.0.81+281 — Hızlı next/prev dokunuşları tek hedefte birleşir; ara parçalar için ağ/open beklenmez. Hazırlanmış oynatıcıya geçişte 8 sn’lik native çağrı beklemesi kaldırıldı; ilk ses 1 sn altında başlar. Android/Linux/Web güncellendi; Windows/iOS asset’leri korundu.",
   "platforms": {
     "android-arm64": "https://github.com/Arise1881/cloudtune-dist/releases/download/cloudtune-latest/CloudTune-arm64.apk",
     "android-armv7": "https://github.com/Arise1881/cloudtune-dist/releases/download/cloudtune-latest/CloudTune-armv7.apk",
