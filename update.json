@@ -1,8 +1,8 @@
 {
-  "version": "3.0.85",
-  "versionCode": 286,
+  "version": "3.0.86",
+  "versionCode": 287,
   "appName": "CloudTune",
-  "notes": "3.0.85+286 — Bazı kısıtlı/çözülemeyen YouTube parçalarında kullanıcı hata ekranında kalmıyordu; tüm kurtarma yolları tükenince kuyrukta sonraki çalınabilir parçaya geçiliyor, başarısız parçalar tekrar denenmiyor, elle yeniden seçim taze hak veriyor. WEB_EMBEDDED_PLAYER ve TVHTML5_SIMPLY_EMBEDDED_PLAYER istemcileri eklendi. 3.0.84 Android AudioEffect kaldırma, güvenli eski motor kapatma ve benign hata filtreleri korundu. 1 sn altı next/prev, Wi-Fi/mobil tampon ve 403/expired URI kurtarması korundu. Windows bu sürümde yok, iOS IPA 3.0.77 korundu.",
+  "notes": "3.0.86+287 — Gerçek cihaz testinde kuyruk sonundaki next aynı parçayı baştan başlatıyordu; radyo kuyruğu artık erken genişliyor, sonuç gelmezse parça sıfırlanmıyor. Kısıtlı/çözülemeyen parçalarda hızlı atlama ve 7 sn kurtarma sınırı eklendi. İlerlemeyen kaynak 4 sn içinde atlanıyor; hata ekranında kilitlenme yok. Next dokunuşunda eski motor anında durduruluyor; kaynak açılmadan ikinci stop ile iki parçanın üst üste binmesi engellendi. Başlık/görsel değişip eski parçanın çalmaya devam etmesi de düzeltildi. Wi-Fi’de iki paralel hazırlıkla next/prev ağ turuna bağlı kalmıyor. 3.0.85 embedded InnerTube istemcileri, 3.0.84 Android AudioEffect kaldırma ve ses karışması düzeltmesi korundu. Windows bu sürümde yok, iOS IPA 3.0.77 korundu.",
   "platforms": {
     "android-arm64": "https://github.com/Arise1881/cloudtune-dist/releases/download/cloudtune-latest/CloudTune-arm64.apk",
     "android-armv7": "https://github.com/Arise1881/cloudtune-dist/releases/download/cloudtune-latest/CloudTune-armv7.apk",
